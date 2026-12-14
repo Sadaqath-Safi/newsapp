@@ -14,8 +14,12 @@
 # misc
 .DS_Store
 .env.local
+.env.local
+.env
 .env.development.local
 .env.test.local
+.sampleOutput.json
+
 .env.production.local
 
 npm-debug.log*
