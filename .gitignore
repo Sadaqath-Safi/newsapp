@@ -18,7 +18,7 @@
 .env
 .env.development.local
 .env.test.local
-.sampleOutput.json
+sampleOutput.json
 
 .env.production.local
 
